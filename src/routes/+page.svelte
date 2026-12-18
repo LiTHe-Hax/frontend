@@ -104,7 +104,6 @@
 			/>
 		</div>
 
-		
 		<Heading level={2}>Organization Details</Heading>
 		<p>
 			<b>Organization Number:</b> 802547-1767
